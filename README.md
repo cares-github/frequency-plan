@@ -38,8 +38,6 @@ as part of that checkpoint.
 - CHIRP csv files. These reside in the csv_chirp directory. These are
   derivatives of the Excel master CARES-ICS-217A.xls file.
 
-- A python3 script that generates a CHIRP csv file from the Excel master
-  frequency list.
 
 
 ### The resistor colour code and the ICS-217A versions
@@ -50,11 +48,11 @@ as part of that checkpoint.
 | BROWN  | 2021-05-22   |           | obsolete          |
 | RED    | 2022-03-23   |           | obsolete          |
 | RED U2 | 2023-02-04   | RED-U2.2  | obsolete          |
-| RED U3 | 2023-03-08   | RED-U3    | Previous version  |
+| RED U3 | 2023-03-08   | RED-U3    | obsolete          |
 | ORANGE | N/A          |           | Unused            |
-| YELLOW | 2024         | YELLOW    | Current version   |
-| GREEN  | 2026-01-29   | GREEN-U1  | Current version   |
-| BLUE   |              |           |                   |
+| YELLOW | 2024         | YELLOW    | obsolete          |
+| GREEN  | 2026-01-29   | GREEN-U1  | Previous version  |
+| BLUE   | 2026-12-06   | BLUE      | Current version   |
 | VIOLET |              |           |                   |
 | GREY   |              |           |                   |
 | WHITE  |              |           |                   |
